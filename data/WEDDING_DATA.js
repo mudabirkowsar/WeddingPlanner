@@ -1,0 +1,73 @@
+const DUMMY_WEDDING_DATA = {
+  // Checklist data for the Checklist Module (Task, completion status, category)
+  checklist: [
+    { id: 't1', task: 'Book the main venue (Ceremony & Reception)', completed: false, category: 'Venue' },
+    { id: 't2', task: 'Finalize Guest List and send Save-the-Dates', completed: false, category: 'Guests' },
+    { id: 't3', task: 'Book Photographer & Videographer', completed: true, category: 'Vendor' },
+    { id: 't4', task: 'Select Wedding Attire (Dress/Tux)', completed: false, category: 'Attire' },
+    { id: 't5', task: 'Meet with Caterer and select menu', completed: false, category: 'Vendor' },
+    { id: 't6', task: 'Book MUA/Hair Stylist', completed: false, category: 'Vendor' },
+    { id: 't7', task: 'Plan and book Honeymoon destination', completed: true, category: 'Travel' },
+    { id: 't8', task: 'Arrange for Sangeet/Mehndi decor and setup', completed: false, category: 'Decor' },
+  ],
+
+  // Static Venue data for the Venue Listing Module
+  venues: [
+    {
+      id: 'v1',
+      name: 'The Grand Vista',
+      location: 'City Center, Main St.',
+      priceRange: '$$$$', 
+      capacity: 350,
+      image: 'https://placehold.co/600x400/E9967A/FFFFFF?text=Grand+Vista',
+      description: 'Luxurious ballroom with high ceilings and stunning city views, perfect for large celebrations.',
+      minPrice: 15000,
+      maxPrice: 30000,
+    },
+    {
+      id: 'v2',
+      name: 'Rose Garden Estate',
+      location: 'Suburban Hills, Garden Rd.',
+      priceRange: '$$$', 
+      capacity: 200,
+      image: 'https://placehold.co/600x400/90B880/000000?text=Rose+Estate',
+      description: 'Charming outdoor garden venue with a beautiful gazebo and intimate setting.',
+      minPrice: 8000,
+      maxPrice: 15000,
+    },
+    {
+      id: 'v3',
+      name: 'The Lighthouse Loft',
+      location: 'Waterfront District',
+      priceRange: '$$', 
+      capacity: 100,
+      image: 'https://placehold.co/600x400/ADD8E6/000000?text=Lighthouse+Loft',
+      description: 'Modern, industrial loft space with exposed brick and panoramic ocean views.',
+      minPrice: 4000,
+      maxPrice: 8000,
+    },
+    {
+      id: 'v4',
+      name: 'Emerald Banquet Hall',
+      location: 'Industrial Park',
+      priceRange: '$$', 
+      capacity: 400,
+      image: 'https://placehold.co/600x400/10B981/FFFFFF?text=Emerald+Hall',
+      description: 'Large, budget-friendly hall suitable for high-capacity events with essential amenities.',
+      minPrice: 6000,
+      maxPrice: 12000,
+    },
+    {
+      id: 'v5',
+      name: 'Historic Manor House',
+      location: 'Rural Countryside',
+      priceRange: '$$$$$', 
+      capacity: 150,
+      image: 'https://placehold.co/600x400/7F00FF/FFFFFF?text=Manor+House',
+      description: 'An exclusive, historic property offering luxurious accommodations and grounds for a weekend wedding.',
+      minPrice: 30000,
+      maxPrice: 50000,
+    },
+  ],
+};
+export default DUMMY_WEDDING_DATA;
